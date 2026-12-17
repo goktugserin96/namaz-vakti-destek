@@ -22,13 +22,13 @@ nav { margin-top:32px; color:var(--muted); font-size:.95em; }
 <p>What leaves the device: your location rounded to about 1 km, sent to aladhan.com to calculate the prayer times; usage statistics and crash reports sent to Google Firebase (never your city or your coordinates); and, if you do not subscribe, what Google AdMob needs to show the banner ad. Subscriptions are handled by Apple.</p>
 <h2>Location</h2>
 <p>If you allow it, the app uses your device's location on the device to find the nearest province name and the qibla direction.</p>
-<p>To calculate the prayer times, the app sends your coordinates rounded to two decimals (about 1 km) to <strong>aladhan.com</strong> (Islamic Network), together with the month and the calculation settings (the Diyanet method). If you picked a province instead, it sends that province centre's coordinates. Your exact position is never sent. Like any website, aladhan.com sees the IP address of the request. The times of a month are then kept on your device, so the app works offline.</p>
+<p>To calculate the prayer times, the app sends your coordinates rounded to two decimals (about 1 km) to <strong>aladhan.com</strong> (Islamic Network), together with the month or the day and the calculation method (Diyanet's). If you picked a province instead, it sends that province centre's coordinates. Your exact position is never sent. Like any website, aladhan.com sees the IP address of the request. The downloaded times are then kept on your device, so the app works offline.</p>
 <p>The last position found is kept on your device for the next launch. You can turn location off at any time in the system settings and pick a province instead.</p>
 <h2>What stays on your device</h2>
-<ul><li>Your settings: province or location mode, notifications, theme, ezan sound</li><li>Prayer times already downloaded</li><li>Prayer tracker, missed-prayer (kaza) counts, fasting and khatm plan</li><li>Dhikr counts and targets, your reading position in the Quran</li><li>The last known subscription state and the date of the first launch (the first 48 hours have no ads)</li></ul>
+<ul><li>Your settings: province or location mode, notifications, theme, ezan sound</li><li>Prayer times already downloaded</li><li>Prayer tracker, missed-prayer (kaza) counts, fasting and khatm plan</li><li>Dhikr counts and targets</li><li>The last known subscription state and the date of the first launch (the first 48 hours have no ads)</li></ul>
 <p>They are deleted when you delete the app (a device backup may still hold them).</p>
 <h2>Notifications</h2>
-<p>Prayer-time notifications are scheduled on your device. No server sends them and nothing about them leaves the device.</p>
+<p>Prayer-time notifications, and the reminders of religious days and Fridays, are scheduled on your device. No server sends them and nothing about them leaves the device.</p>
 <h2>Usage statistics and crash reports</h2>
 <p>The app uses <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>, only in the builds published on the App Store and TestFlight.</p>
 <ul><li>Analytics receives which screens are opened and a few actions (turning notifications on or off, picking a province, switching to device location), with device and app details such as model, system version, app version and an app instance identifier. It never receives your city, province or coordinates. Google may estimate a coarse region, such as the country, from the IP address.</li><li>Crashlytics receives crash reports and a few error records (for example, when the prayer times could not be downloaded), with the device model, system version and app version. No location is attached.</li></ul>
@@ -41,10 +41,10 @@ nav { margin-top:32px; color:var(--muted); font-size:.95em; }
 <h2>Subscription</h2>
 <p>The ad-free subscription is bought and managed through the App Store with your Apple Account. Apple takes the payment; the app never sees your card or your Apple Account. It only checks on your device whether a subscription is active, and remembers the answer. With Family Sharing, members of your family get the same.</p>
 <h2>Other connections</h2>
-<ul><li>Quran recitation is streamed from <strong>cdn.islamic.network</strong> (Islamic Network) when you play it. That server sees the IP address and which verse's audio is requested. Reading the Quran needs no connection.</li><li>At launch, the app reads a small update file from <strong>GitHub Pages</strong> (goktugserin96.github.io) to know whether a newer version is required. The request carries nothing about you; GitHub sees the IP address.</li></ul>
+<ul><li>The app carries no mushaf (the full text of the Quran) and no recitation; the Dua tab has short suras and Quranic duas in Arabic only. Tapping a sura in the Kur'an tab opens it on <strong>kuran.diyanet.gov.tr</strong>, the official Quran portal of Diyanet İşleri Başkanlığı, in your browser; the link to the source of the religious days opens vakithesaplama.diyanet.gov.tr. The app sends nothing to these sites; what the browser exchanges with them is governed by their own terms.</li><li>At launch, the app reads a small update file from <strong>GitHub Pages</strong> (goktugserin96.github.io) to know whether a newer version is required. The request carries nothing about you; GitHub sees the IP address.</li></ul>
 <p>All connections are encrypted (HTTPS).</p>
 <h2>Sharing</h2>
-<p>Sharing a verse or the monthly table hands it to your device's share sheet. You choose whether to send it and where.</p>
+<p>Sharing a dua or the monthly table hands it to your device's share sheet. You choose whether to send it and where.</p>
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and does not knowingly collect personal information from them.</p>
 <h2>Your rights</h2>
