@@ -3,5 +3,10 @@
     "minimum": "1.1.0",
     "latest": "1.2.0",
     "storeUrl": "https://apps.apple.com/app/id6796658533"
+  },
+  "android": {
+    "minimum": "1.2.0",
+    "latest": "1.2.0",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.gsmobil.namaz"
   }
 }
